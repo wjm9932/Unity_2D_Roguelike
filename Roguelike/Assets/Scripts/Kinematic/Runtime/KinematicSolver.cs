@@ -38,6 +38,8 @@ namespace Kinematic.Runtime
 
         internal void Solve()
         {
+            KinematicBodyExtension.RefreshCollisionMasks();
+
             // Teleport 요청이 있다면 Teleport부터 적용한다.
             HandleTeleport();
 
